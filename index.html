@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132c2c">
+  <meta name="description" content="Votre espace d’entraînement à la théorie du pilote privé avion PPL(A).">
+  <title>Plan de vol — Pilote privé PPL(A)</title>
+  <link rel="stylesheet" href="./vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./bibliotheque.css">
+  <script defer src="./fiches.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a href="#contenu" class="skip">Aller au contenu</a>
+  <div class="shell">
+    <aside id="sidebar" class="sidebar"></aside>
+    <div class="main-shell">
+      <header id="topbar" class="topbar"></header>
+      <main id="contenu" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="notification" class="toast" role="status" aria-live="polite"></div>
+  <dialog id="replace-exam" aria-labelledby="replace-title">
+    <form method="dialog">
+      <h2 id="replace-title">Remplacer la simulation en cours ?</h2>
+      <p>Vos réponses à la simulation actuelle seront effacées.</p>
+      <div class="actions">
+        <button class="button outline" value="cancel" autofocus>Annuler</button>
+        <button class="button primary" value="replace">Nouvelle simulation</button>
+      </div>
+    </form>
+  </dialog>
+  <noscript>Activez JavaScript pour accéder aux modules et enregistrer votre progression.</noscript>
+</body>
+</html>
